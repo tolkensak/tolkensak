@@ -1,6 +1,6 @@
 # Hey, I'm Tolkyn
 
-Senior Full Stack Engineer · React/TypeScript, Next.js, Node.js, AI/RAG · PHP/Laravel
+Senior Full Stack Engineer · React/TypeScript, Next.js, Node.js, AI/RAG · PHP/Laravel · C/C++
 📍 Almaty, Kazakhstan · 🌍 Open to remote roles
 
 <br />
@@ -22,25 +22,25 @@ Deep background in PHP/Laravel and C/C++ systems programming.
 ## 🧰 Tech Toolbox
 
 
-💠 `PHP` `Laravel` `Symfony` `Node.js` `NestJS` `Next.js` `Next.js API Routes` `NextAuth.js` `GraphQL` `REST APIs`
+💠 `PHP` `Laravel` `Next.js` `NestJS` `Node.js` `Next.js API Routes` `NextAuth.js` `GraphQL` `REST APIs` `Symfony`
 
-💠 `JavaScript` `TypeScript` `React` `LangChain.js` `WebSockets` `Google Charts` `jQuery` `JWT`
+💠 `React` `TypeScript` `LangChain.js` `WebSockets` `Google Charts` `JavaScript` `jQuery` `JWT` `Vite` `Webpack`
 
-💠 `RAG (Retrieval-Augmented Generation)` `Vector Databases (Pinecone)` `LLM Integration (Groq, OpenAI)` `Embeddings` `Semantic Search` `AI Application Development`
+💠 `RAG (Retrieval-Augmented Generation)` `Vector Databases (Pinecone)` `LLM Integration (Groq, OpenAI)` `Embeddings` `Semantic Search`
 
-💠 `HTML5` `CSS3` `SCSS` `shadcn/ui` `Radix UI` `Tailwind CSS` `Bootstrap`
+💠 `HTML5` `CSS3` `SCSS` `shadcn/ui` `Radix UI` `Tailwind CSS` `Bootstrap` `Figma`
 
 💠 `PostgreSQL` `MySQL` `MariaDB` `MongoDB` `Redis` `TypeORM` `Drizzle ORM` `Prisma` `MS SQL Server`
 
-💠 `Linux` `Docker` `SSH` `Apache` `Nginx` `GitHub` `Jira` `Vercel`
+💠 `Docker` `GitHub` `Vercel` `Cloudflare` `SSH` `Jira` `Apache` `Nginx` `Linux`
 
-💠 `C` `C++` `STL` `MFC` `Windows API` `Windows CE` `GPS`
+💠 `C` `C++` `MFC` `STL` `GPS` `WinAPI`
 
 <br />
 
 ## 📌 Featured Projects
 
-### 💠 🚀 TaskFlow
+### 🚀 TaskFlow
 
 [GitHub](https://github.com/tolkensak/TaskFlow)&nbsp;&nbsp;&nbsp;[Live Demo](https://taskflow-ivory-nu.vercel.app)
 
@@ -49,7 +49,7 @@ Real-time collaborative task management with GraphQL subscriptions, Redis Pub/Su
 **Tech Stack:** NestJS, GraphQL, React, Next.js, PostgreSQL, MongoDB, Redis, Docker, Render, Vercel
 
 
-### 💠 🧠 DocuMind
+### 🧠 DocuMind
 
 [GitHub](https://github.com/tolkensak/documind)&nbsp;&nbsp;&nbsp;[Live Demo](https://documind-seven-sable.vercel.app)
 
@@ -57,7 +57,7 @@ An AI-Powered intelligent document assistant that lets you upload PDFs and ask q
 
 **Tech Stack:** Next.js, React, shadcn/ui, Radix UI, RAG (Retrieval-Augmented Generation), LangChain.js, Vector Databases (Pinecone), LLM Integration (Groq, OpenAI), Embeddings, Semantic Search, AI Application Development, Vercel
 
-### 💠&nbsp;&nbsp;<img src="image/tol11.png" alt="" height="18"> tol11
+### <img src="image/tol11.png" alt="" height="18"> tol11
 
 [GitHub](https://github.com/tolkensak/tol11)
 
@@ -65,7 +65,7 @@ Multi-language utility library in continuous development since 2007. Supports mu
 
 **Tech Stack:** C, C++, MFC, MySQL, XML, Windows API
 
-### 💠&nbsp;&nbsp;Ⓜ️ HOSTKEY Modules
+### Ⓜ️ HOSTKEY Modules
 
 Production modules for a global hosting platform:
 
@@ -73,7 +73,7 @@ Production modules for a global hosting platform:
 
 **Tech Stack:** PHP, JavaScript, jQuery, PowerDNS, Google Charts, MySQL, REST API, DNS Management, HTML5, CSS3, SCSS, Figma
 
-### 💠 📱 ASO Audit Agent
+### 📱 ASO Audit Agent
 
 [GitHub](https://github.com/tolkensak/aso-audit-agent)&nbsp;&nbsp;&nbsp;[Live Demo](https://aso-audit-agent-rho.vercel.app)
 
@@ -81,7 +81,7 @@ AI-powered App Store Optimization audit tool with real-time analysis and actiona
 
 **Tech Stack:** Next.js, TypeScript, React, Tailwind CSS, Mastra AI, Groq, Vercel
 
-### 💠 🔗 link-hub
+### 🔗 link-hub
 
 [GitHub](https://github.com/tolkensak/link-hub)&nbsp;&nbsp;&nbsp;[Live Demo](https://link-hub-tan.vercel.app)
 
@@ -89,7 +89,7 @@ Full-stack link management platform with GitHub OAuth, PostgreSQL, and Drizzle O
 
 **Tech Stack:** Next.js, TypeScript, shadcn/ui, Radix UI, PostgreSQL, Drizzle ORM, Tailwind CSS, Vercel
 
-### 💠 🌡️ Temperature App
+### 🌡️ Temperature App
 
 [GitHub](https://github.com/tolkensak/temperature-app)&nbsp;&nbsp;&nbsp;[Live Demo](https://temperature-app-sooty.vercel.app)
 
@@ -97,7 +97,7 @@ Modern weather app with real-time data, temperature conversion, history tracking
 
 **Tech Stack:** React, TypeScript, Zustand, React Query, Vite, Vitest, Vercel
 
-### 💠 🌦️ My Weather App
+### 🌦️ My Weather App
 
 [GitHub](https://github.com/tolkensak/my-weather-app)&nbsp;&nbsp;&nbsp;[Live Demo](https://my-weather-app-liard-nine.vercel.app)
 
@@ -105,25 +105,25 @@ Full-stack weather app with server-side rendering and responsive design
 
 **Tech Stack:** Next.js, TypeScript, Tailwind CSS, Open-Meteo API, Vercel
 
-### 💠&nbsp;&nbsp;<img src="image/busincard.png" alt="" height="18"> Busincard
+### <img src="image/busincard.png" alt="" height="18"> Busincard
 
 Business promotion platform with interactive maps and client dashboards
 
 **Tech Stack:** PHP, JavaScript, jQuery, MySQL, DataTables, BingMap
 
-### 💠&nbsp;&nbsp;<img src="image/fitomir.png" alt="" height="18"> Fitomir
+### <img src="image/fitomir.png" alt="" height="18"> Fitomir
 
 Full e‑commerce (cart, orders, product registration)
 
 **Tech Stack:** PHP, Laravel, JavaScript, jQuery, MySQL
 
-### 💠&nbsp;&nbsp;<img src="image/mobilegis.png" alt="" height="18"> MobileGIS
+### <img src="image/mobilegis.png" alt="" height="18"> MobileGIS
 
 Windows Pocket PC GIS for field work
 
 **Tech Stack:** C++, STL, MFC, GPS, WinAPI
 
-### 💠&nbsp;&nbsp;<img src="image/medlab.png" alt="" height="18"> Medlab
+### <img src="image/medlab.png" alt="" height="18"> Medlab
 
 Medical lab automation web app
 
@@ -144,9 +144,10 @@ Medical lab automation web app
 
 <br />
 
-## 📫 Contact
+## 📫 Contact and Profiles
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tolken.sak@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tolkensak)
-[![Portfolio](https://img.shields.io/badge/Portfolio-1e3c72?style=for-the-badge&logo=google-chrome&logoColor=white)](https://tolkensak.github.io/tolkensak)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tolkyn-akhmetollauly-0a3873a9)
+- ✉️ Email: [tolken.sak@gmail.com](mailto:tolken.sak@gmail.com)
+- 🤵 Resume: [resume.tolkyn.workers.dev](https://resume.tolkyn.workers.dev)
+- 🐙 GitHub: [github.com/tolkensak](https://github.com/tolkensak)
+- 🔗 LinkedIn: [linkedin.com/in/tolkyn-akhmetollauly-0a3873a9](https://linkedin.com/in/tolkyn-akhmetollauly-0a3873a9)
+- 🌐 Portfolio: [tolkensak.github.io/tolkensak](https://tolkensak.github.io/tolkensak)

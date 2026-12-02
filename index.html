@@ -52,6 +52,7 @@ a:hover {
     background-image: url('image/profile.png');
     background-repeat: no-repeat;
     background-position: 1rem top;
+    background-size: 50px 50px;
     text-align: center;
     padding-top: 1rem;
 }
@@ -59,7 +60,7 @@ a:hover {
 @media (max-width: 640px) {
     .header {
         background-position: 0.5rem top;
-        background-size:  40px 40px;
+        background-size: 40px 40px;
         padding-top: 2.5rem;
     }
 }
@@ -130,35 +131,35 @@ a:hover {
     padding: 1.5rem 0;
 }
 
-.paragraph+.paragraph {
+.para+.para {
     margin-top: 0.8rem;
 }
 
-/* Skills */
-
-.modules-set,
-.skills-set {
+.list-item {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
+    column-gap: 0.5rem;
+    justify-content: start;
+}
+.list-item::before {
+    display: block;
+    content: '💠';
 }
 
-.skills-set::before {
-    content: '💠';
-    padding-top: 0.3rem;
+/* Skills */
+.modules-set,
+.skills-set {
+    display: inline-flex;
+    gap: 0.3rem;
+    flex-wrap: wrap;
 }
 
 .set-item {
-    display: inline-block;
     background: #eef2ff;
-    border-radius: 12px;
+    border-radius: 6px;
     font-size: 0.9rem;
     padding: 0.3rem 0.7rem;
+    white-space: nowrap;
 }
-
-/* .modules-set .set-item::before {
-    content: '💠 ';
-} */
 
 /* Projects */
 
@@ -171,10 +172,10 @@ a:hover {
     font-size: 1.2rem;
 }
 
-.project-title::before {
+/*.project-title::before {
     content: '💠 ';
 }
-/* .project-title::before {
+ .project-title::before {
     content: '';
     display: inline-block;
     width: 16px;
@@ -214,8 +215,7 @@ a:hover {
     content: "Tech Stack: ";
 }
 
-.language-list,
-.contact-links {
+.language-list {
     display: flex;
     gap: 1.2rem;
     flex-wrap: wrap;
@@ -235,7 +235,7 @@ footer {
 <!-- Header -->    
         <div class="header">
             <div class="name">Tolkyn Akhmetollauly</div>
-            <div class="tagline">Senior Full Stack Engineer · React/TypeScript, Next.js, Node.js, AI/RAG · PHP/Laravel</div>
+            <div class="tagline">Senior Full Stack Engineer · React/TypeScript, Next.js, Node.js, AI/RAG · PHP/Laravel · C/C++</div>
             <div class="badge-container">
                 <span class="badge">🇰🇿 Almaty</span>
                 <span class="badge">🌍 Open to remote roles</span>
@@ -245,46 +245,54 @@ footer {
         <div class="section">
             <div class="section-title">👋 About me</div>
             <div class="section-body">
-                <div class="paragraph">Senior Full Stack Developer with 18+ years of experience, specializing in React/TypeScript, Next.js, Node.js, and modern full-stack development.</div>
-                <div class="paragraph">Recently shipped TaskFlow — a real-time collaborative platform with GraphQL subscriptions, Redis Pub/Sub, and a hybrid PostgreSQL/MongoDB architecture.</div>
-                <div class="paragraph">Deep background in PHP/Laravel and C/C++ systems programming.</div>
+                <div class="para">Senior Full Stack Developer with 18+ years of experience, specializing in React/TypeScript, Next.js, Node.js, and modern full-stack development.</div>
+                <div class="para">Recently shipped TaskFlow — a real-time collaborative platform with GraphQL subscriptions, Redis Pub/Sub, and a hybrid PostgreSQL/MongoDB architecture.</div>
+                <div class="para">Deep background in PHP/Laravel and C/C++ systems programming.</div>
             </div>
         </div>
 <!-- Tech skills -->
         <div class="section">
             <div class="section-title">🛠️ Tech skills</div>
             <div class="section-body">
-                <div class="paragraph skills-set">
+                <div class="list-item para">
+                <div class="skills-set">
                     <span class="set-item">PHP</span>
                     <span class="set-item">Laravel</span>
-                    <span class="set-item">Symfony</span>
-                    <span class="set-item">Node.js</span>
-                    <span class="set-item">NestJS</span>
                     <span class="set-item">Next.js</span>
+                    <span class="set-item">NestJS</span>
+                    <span class="set-item">Node.js</span>
                     <span class="set-item">Next.js API Routes</span>
                     <span class="set-item">NextAuth.js</span>
                     <span class="set-item">GraphQL</span>
                     <span class="set-item">REST APIs</span>
+                    <span class="set-item">Symfony</span>
                 </div>
-                <div class="paragraph skills-set">
-                    <span class="set-item">JavaScript</span>
-                    <span class="set-item">TypeScript</span>
+                </div>
+                <div class="list-item para">
+                <div class="skills-set">
                     <span class="set-item">React</span>
+                    <span class="set-item">TypeScript</span>
                     <span class="set-item">LangChain.js</span>
                     <span class="set-item">WebSockets</span>
                     <span class="set-item">Google Charts</span>
+                    <span class="set-item">JavaScript</span>
                     <span class="set-item">jQuery</span>
                     <span class="set-item">JWT</span>
+                    <span class="set-item">Vite</span>
+                    <span class="set-item">Webpack</span>
                 </div>
-                <div class="paragraph skills-set">
+                </div>
+                <div class="list-item para">
+                <div class="skills-set">
                     <span class="set-item">RAG (Retrieval-Augmented Generation)</span>
                     <span class="set-item">Vector Databases (Pinecone)</span>
                     <span class="set-item">LLM Integration (Groq, OpenAI)</span>
                     <span class="set-item">Embeddings</span>
                     <span class="set-item">Semantic Search</span>
-                    <span class="set-item">AI Application Development</span>
                 </div>
-                <div class="paragraph skills-set">
+                </div>
+                <div class="list-item para">
+                <div class="skills-set">
                     <span class="set-item">HTML5</span>
                     <span class="set-item">CSS3</span>
                     <span class="set-item">SCSS</span>
@@ -292,8 +300,11 @@ footer {
                     <span class="set-item">Radix UI</span>
                     <span class="set-item">Tailwind CSS</span>
                     <span class="set-item">Bootstrap</span>
+                    <span class="set-item">Figma</span>
                 </div>
-                <div class="paragraph skills-set">
+                </div>
+                <div class="list-item para">
+                <div class="skills-set">
                     <span class="set-item">PostgreSQL</span>
                     <span class="set-item">MySQL</span>
                     <span class="set-item">MariaDB</span>
@@ -304,19 +315,29 @@ footer {
                     <span class="set-item">Prisma</span>
                     <span class="set-item">MS SQL Server</span>
                 </div>
-                <div class="paragraph skills-set">
-                    <span class="set-item">Linux</span>
+                </div>
+                <div class="list-item para">
+                <div class="skills-set">
                     <span class="set-item">Docker</span>
+                    <span class="set-item">GitHub</span>
+                    <span class="set-item">Vercel</span>
+                    <span class="set-item">Cloudflare</span>
                     <span class="set-item">SSH</span>
+                    <span class="set-item">Jira</span>
                     <span class="set-item">Apache</span>
                     <span class="set-item">Nginx</span>
-                    <span class="set-item">GitHub</span>
-                    <span class="set-item">Jira</span>
-                    <span class="set-item">Vercel</span>
+                    <span class="set-item">Linux</span>
                 </div>
-                <div class="paragraph skills-set">
-                    <span class="set-item">C</span> <span class="set-item">C++</span> <span class="set-item">STL</span> <span class="set-item">MFC</span>
-                    <span class="set-item">Windows API</span> <span class="set-item">Windows CE</span> <span class="set-item">GPS</span>
+                </div>
+                <div class="list-item para">
+                <div class="skills-set">
+                    <span class="set-item">C</span>
+                    <span class="set-item">C++</span>
+                    <span class="set-item">MFC</span>
+                    <span class="set-item">STL</span>
+                    <span class="set-item">GPS</span>
+                    <span class="set-item">WinAPI</span>
+                </div>
                 </div>
             </div>
         </div>
@@ -325,44 +346,44 @@ footer {
             <div class="section-title">📌 Selected projects</div>
             <div class="section-body">
                 <div class="project">
-                    <div class="project-title-wrapper paragraph">
-                        <div class="project-title paragraph">🚀 TaskFlow</div>
-                        <div class="project-links paragraph">
+                    <div class="project-title-wrapper para">
+                        <div class="project-title para">🚀 TaskFlow</div>
+                        <div class="project-links para">
                             <a href="https://github.com/tolkensak/TaskFlow" target="_blank">GitHub</a>
                             <a href="https://taskflow-ivory-nu.vercel.app" target="_blank">Live Demo</a>
                         </div>
                     </div>
-                    <div class="paragraph">Real-time collaborative task management with GraphQL subscriptions, Redis Pub/Sub, and drag-and-drop Kanban.</div>
-                    <div class="project-tech-stack paragraph">NestJS, GraphQL, React, Next.js, PostgreSQL, MongoDB, Redis, Docker, Render, Vercel</div>
+                    <div class="para">Real-time collaborative task management with GraphQL subscriptions, Redis Pub/Sub, and drag-and-drop Kanban.</div>
+                    <div class="project-tech-stack para">NestJS, GraphQL, React, Next.js, PostgreSQL, MongoDB, Redis, Docker, Render, Vercel</div>
                 </div>
                 <div class="project">
-                    <div class="project-title-wrapper paragraph">
-                        <div class="project-title paragraph">🧠 DocuMind</div>
-                        <div class="project-links paragraph">
+                    <div class="project-title-wrapper para">
+                        <div class="project-title para">🧠 DocuMind</div>
+                        <div class="project-links para">
                             <a href="https://github.com/tolkensak/documind" target="_blank">GitHub</a>
                             <a href="https://documind-seven-sable.vercel.app" target="_blank">Live Demo</a>
                         </div>
                     </div>
-                    <div class="paragraph">An AI-Powered intelligent document assistant that lets you upload PDFs and ask questions in natural language.</div>
-                    <div class="project-tech-stack paragraph">Next.js · React · shadcn/ui · Radix UI · RAG (Retrieval-Augmented Generation) · LangChain.js · Vector Databases (Pinecone) · LLM Integration (Groq, OpenAI) · Embeddings · Semantic Search · AI Application Development · Vercel</div>
+                    <div class="para">An AI-Powered intelligent document assistant that lets you upload PDFs and ask questions in natural language.</div>
+                    <div class="project-tech-stack para">Next.js · React · shadcn/ui · Radix UI · RAG (Retrieval-Augmented Generation) · LangChain.js · Vector Databases (Pinecone) · LLM Integration (Groq, OpenAI) · Embeddings · Semantic Search · AI Application Development · Vercel</div>
                 </div>
                 <div class="project">
-                    <div class="project-title-wrapper paragraph">
-                        <div class="project-title paragraph"><img class="project-icon" src="image/tol11.png" alt=""> tol11 — C/C++ Utility Library</div>
-                        <div class="project-links paragraph">
+                    <div class="project-title-wrapper para">
+                        <div class="project-title para"><img class="project-icon" src="image/tol11.png" alt=""> tol11 — C/C++ Utility Library</div>
+                        <div class="project-links para">
                             <a href="https://github.com/tolkensak/tol11" target="_blank">GitHub</a>
                         </div>
                     </div>
-                    <div class="paragraph">Multi-language utility library in continuous development since 2007. Supports multiple Visual Studio versions and includes 5 libraries.</div>
-                    <div class="project-tech-stack paragraph">C, C++, MFC, MySQL, XML, Windows API</div>
+                    <div class="para">Multi-language utility library in continuous development since 2007. Supports multiple Visual Studio versions and includes 5 libraries.</div>
+                    <div class="project-tech-stack para">C, C++, MFC, MySQL, XML, Windows API</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph">Ⓜ️ HOSTKEY Modules — Production Work</div>
-                    <!--<div class="project-links paragraph">
+                    <div class="project-title para">Ⓜ️ HOSTKEY Modules — Production Work</div>
+                    <!--<div class="project-links para">
                         <a href="https://github.com/tolkensak/hostkey-modules" target="_blank">GitHub</a>
                     </div>-->
-                    <div class="paragraph">Production modules for a global hosting platform:</div>
-                    <div class="paragraph modules-set">
+                    <div class="para">Production modules for a global hosting platform:</div>
+                    <div class="para modules-set">
                         <span class="set-item">DNS Management (PowerDNS)</span> 
                         <span class="set-item">External Server Management</span> 
                         <span class="set-item">Tags Management</span> 
@@ -373,63 +394,63 @@ footer {
                         <span class="set-item">Two-factor Authentication (2FA) using TOTP, email, and SMS</span> 
                         <span class="set-item">Login & Social Login (Google, GitHub, VK)</span>
                     </div>
-                    <div class="project-tech-stack paragraph">PHP, JavaScript, jQuery, PowerDNS, Google Charts, MySQL, REST API, DNS Management</div>
+                    <div class="project-tech-stack para">PHP, JavaScript, jQuery, PowerDNS, Google Charts, MySQL, REST API, DNS Management</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph">📱 ASO Audit Agent</div>
-                    <div class="project-links paragraph">
+                    <div class="project-title para">📱 ASO Audit Agent</div>
+                    <div class="project-links para">
                         <a href="https://github.com/tolkensak/aso-audit-agent" target="_blank">GitHub</a>
                         <a href="https://aso-audit-agent-rho.vercel.app" target="_blank">Live Demo</a>
                     </div>
-                    <div class="paragraph">AI-powered App Store Optimization audit tool with real-time analysis and actionable recommendations.</div>
-                    <div class="project-tech-stack paragraph">Next.js · TypeScript · React · Tailwind CSS · Mastra AI · Groq · Vercel</div>
+                    <div class="para">AI-powered App Store Optimization audit tool with real-time analysis and actionable recommendations.</div>
+                    <div class="project-tech-stack para">Next.js · TypeScript · React · Tailwind CSS · Mastra AI · Groq · Vercel</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph">🔗 link-hub</div>
-                    <div class="project-links paragraph">
+                    <div class="project-title para">🔗 link-hub</div>
+                    <div class="project-links para">
                         <a href="https://github.com/tolkensak/link-hub" target="_blank">GitHub</a>
                         <a href="https://link-hub-tan.vercel.app" target="_blank">Live Demo</a>
                     </div>
-                    <div class="paragraph">Full-stack link management platform with GitHub OAuth, PostgreSQL, and Drizzle ORM.</div>
-                    <div class="project-tech-stack paragraph">Next.js, TypeScript, shadcn/ui, Radix UI, PostgreSQL, Drizzle ORM, Tailwind CSS · Vercel</div>
+                    <div class="para">Full-stack link management platform with GitHub OAuth, PostgreSQL, and Drizzle ORM.</div>
+                    <div class="project-tech-stack para">Next.js, TypeScript, shadcn/ui, Radix UI, PostgreSQL, Drizzle ORM, Tailwind CSS · Vercel</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph">🌡️ Temperature App</div>
-                    <div class="project-links paragraph">
+                    <div class="project-title para">🌡️ Temperature App</div>
+                    <div class="project-links para">
                         <a href="https://github.com/tolkensak/temperature-app" target="_blank">GitHub</a>
                         <a href="https://temperature-app-sooty.vercel.app" target="_blank">Live Demo</a>
                     </div>
-                    <div class="paragraph">Modern weather app with real-time data, temperature conversion, history tracking, and dark mode.</div>
-                    <div class="project-tech-stack paragraph">React · TypeScript · Zustand · React Query · Vite · Vitest · Vercel</div>
+                    <div class="para">Modern weather app with real-time data, temperature conversion, history tracking, and dark mode.</div>
+                    <div class="project-tech-stack para">React · TypeScript · Zustand · React Query · Vite · Vitest · Vercel</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph">🌦️ My Weather App</div>
-                    <div class="project-links paragraph">
+                    <div class="project-title para">🌦️ My Weather App</div>
+                    <div class="project-links para">
                         <a href="https://github.com/tolkensak/my-weather-app" target="_blank">GitHub</a>
                         <a href="https://my-weather-app-liard-nine.vercel.app" target="_blank">Live Demo</a>
                     </div>
-                    <div class="paragraph">Full-stack weather application with server-side rendering and responsive design.</div>
-                    <div class="project-tech-stack paragraph">Next.js · TypeScript · Tailwind CSS · Open-Meteo API · Vercel</div>
+                    <div class="para">Full-stack weather application with server-side rendering and responsive design.</div>
+                    <div class="project-tech-stack para">Next.js · TypeScript · Tailwind CSS · Open-Meteo API · Vercel</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph"><img class="project-icon" src="image/busincard.png" alt=""> Busincard</div>
-                    <div class="paragraph">Business promotion platform with interactive maps and client dashboards.</div>
-                    <div class="project-tech-stack paragraph">PHP · JavaScript · jQuery · MySQL · DataTables · BingMap</div>
+                    <div class="project-title para"><img class="project-icon" src="image/busincard.png" alt=""> Busincard</div>
+                    <div class="para">Business promotion platform with interactive maps and client dashboards.</div>
+                    <div class="project-tech-stack para">PHP · JavaScript · jQuery · MySQL · DataTables · BingMap</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph"><img class="project-icon" src="image/fitomir.png" alt=""> Fitomir (e-commerce)</div>
-                    <div class="paragraph">Full online store with shopping cart, order dispatch, product registration.</div>
-                    <div class="project-tech-stack paragraph">PHP · Laravel · JavaScript · jQuery · MySQL · Bootstrap</div>
+                    <div class="project-title para"><img class="project-icon" src="image/fitomir.png" alt=""> Fitomir (e-commerce)</div>
+                    <div class="para">Full online store with shopping cart, order dispatch, product registration.</div>
+                    <div class="project-tech-stack para">PHP · Laravel · JavaScript · jQuery · MySQL · Bootstrap</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph"><img class="project-icon" src="image/mobilegis.png" alt=""> MobileGIS (Windows Pocket PC)</div>
-                    <div class="paragraph">Mobile geographic information system for field data collection.</div>
-                    <div class="project-tech-stack paragraph">C++ · STL · MFC · Windows CE · GPS</div>
+                    <div class="project-title para"><img class="project-icon" src="image/mobilegis.png" alt=""> MobileGIS (Windows Pocket PC)</div>
+                    <div class="para">Mobile geographic information system for field data collection.</div>
+                    <div class="project-tech-stack para">C++ · STL · MFC · Windows CE · GPS</div>
                 </div>
                 <div class="project">
-                    <div class="project-title paragraph"><img class="project-icon" src="image/medlab.png" alt=""> Medlab (Lab automation)</div>
-                    <div class="paragraph">Web-based workflow automation for a medical laboratory.</div>
-                    <div class="project-tech-stack paragraph">PHP · MySQL · JavaScript · HTML · CSS</div>
+                    <div class="project-title para"><img class="project-icon" src="image/medlab.png" alt=""> Medlab (Lab automation)</div>
+                    <div class="para">Web-based workflow automation for a medical laboratory.</div>
+                    <div class="project-tech-stack para">PHP · MySQL · JavaScript · HTML · CSS</div>
                 </div>
             </div>
         </div>
@@ -437,7 +458,7 @@ footer {
         <div class="section">
             <div class="section-title">💬 Languages</div>
             <div class="section-body">
-                <div class="language-list paragraph">
+                <div class="language-list para">
                     <span>Kazakh (native)</span>
                     <span>English (B2-Professional)</span>
                     <span>Chinese (B2)</span>
@@ -447,13 +468,14 @@ footer {
         </div>
 <!-- Contact and profiles -->
         <div class="section">
-            <div class="section-title">📫 Contact and profiles</div>
+            <div class="section-title">📫 Contact and Profiles</div>
             <div class="section-body">
-                <div class="contact-links paragraph">
-                    <a href="mailto:tolken.sak@gmail.com">✉️ tolken.sak@gmail.com</a>
-                    <a href="https://github.com/tolkensak" target="_blank">🐙 GitHub</a>
-                    <a href="https://tolkensak.github.io/tolkensak" target="_blank">🌐 Portfolio</a>
-                    <a href="https://www.linkedin.com/in/tolkyn-akhmetollauly-0a3873a9" target="_blank">🔗 LinkedIn</a>
+                <div class="contact-links">
+                    <div class="para">✉️ Email: <a href="mailto:tolken.sak@gmail.com">tolken.sak@gmail.com</a></div>
+                    <div class="para">🤵 Resume: <a href="https://resume.tolkyn.workers.dev" target="_blank">resume.tolkyn.workers.dev</a></div>
+                    <div class="para">🐙 GitHub: <a href="https://github.com/tolkensak" target="_blank">github.com/tolkensak</a></div>
+                    <div class="para">🔗 LinkedIn: <a href="https://linkedin.com/in/tolkyn-akhmetollauly-0a3873a9" target="_blank">linkedin.com/in/tolkyn-akhmetollauly-0a3873a9</a></div>
+                    <div class="para">🌐 Portfolio: <a href="https://tolkensak.github.io/tolkensak" target="_blank">tolkensak.github.io/tolkensak</a></div>
                 </div>
             </div>
         </div>
