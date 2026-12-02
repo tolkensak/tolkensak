@@ -146,8 +146,12 @@ Medical lab automation web app
 
 ## 📫 Contact and Profiles
 
-- ✉️ Email: [tolken.sak@gmail.com](mailto:tolken.sak@gmail.com)
-- 🤵 Resume: [resume.tolkyn.workers.dev](https://resume.tolkyn.workers.dev)
-- 🐙 GitHub: [github.com/tolkensak](https://github.com/tolkensak)
-- 🔗 LinkedIn: [linkedin.com/in/tolkyn-akhmetollauly-0a3873a9](https://linkedin.com/in/tolkyn-akhmetollauly-0a3873a9)
-- 🌐 Portfolio: [tolkensak.github.io/tolkensak](https://tolkensak.github.io/tolkensak)
+✉️ Email: [tolken.sak@gmail.com](mailto:tolken.sak@gmail.com)
+
+🤵 Resume: [resume.tolkyn.workers.dev](https://resume.tolkyn.workers.dev)
+
+🐙 GitHub: [github.com/tolkensak](https://github.com/tolkensak)
+
+🔗 LinkedIn: [linkedin.com/in/tolkyn-akhmetollauly-0a3873a9](https://linkedin.com/in/tolkyn-akhmetollauly-0a3873a9)
+
+🌐 Portfolio: [tolkensak.github.io/tolkensak](https://tolkensak.github.io/tolkensak)
